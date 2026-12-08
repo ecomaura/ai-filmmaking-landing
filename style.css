@@ -1,0 +1,34 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:#111;background:#fff;line-height:1.4}
+img{max-width:100%;display:block}
+.btn{display:inline-block;background:#2f9e5b;color:#fff;text-decoration:none;text-align:center;font-weight:700;border-radius:24px;padding:10px 26px;box-shadow:0 3px 0 #1f7a43}
+.btn small{display:block;font-size:11px;font-weight:400;margin-top:2px}
+.topbar{background:#000;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 24px}
+.topbar .logo{height:24px;width:auto}
+.topbar p{font-size:12px;flex:1}
+.topbar .btn{font-size:14px;padding:8px 22px}
+.hero{max-width:900px;margin:0 auto;padding:18px 20px 30px;text-align:center}
+.pill{display:inline-block;border:2px dashed #20c4d8;background:#111;color:#fff;font-weight:700;font-size:13px;padding:6px 18px;border-radius:20px;margin-bottom:22px}
+h1{font-size:34px;line-height:1.25;font-weight:800}
+h1 mark{background:#ffe600;color:#111;padding:0 4px}
+h1 .red{color:#c0121f}
+.earn{display:inline-block;background:#ffe600;font-weight:800;font-size:19px;padding:4px 22px;margin:14px 0 26px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;text-align:left;align-items:start}
+.video{border-radius:6px;overflow:hidden;background:#2b3340}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.checks{list-style:none;font-size:11.5px}
+.checks li{display:flex;gap:7px;margin-bottom:9px}
+.checks li::before{content:"";flex:0 0 9px;height:9px;margin-top:3px;background:#2f9e5b;border-radius:2px}
+.checks b{display:inline}
+.price-note{font-size:10px;color:#777;margin:4px 0 14px}
+.cta-wrap{text-align:center;margin-top:10px}
+.proof{background:#ececec;padding:34px 20px 40px;text-align:center}
+h2{font-size:21px;font-weight:800;margin-bottom:24px}
+.phones{max-width:800px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.phones img{width:100%;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.stories{padding:36px 20px 50px;text-align:center}
+.cards{max-width:800px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.cards img{width:56px;height:56px;border-radius:50%;margin:0 auto 8px}
+.cards h3{font-size:14px;margin-bottom:6px}
+.cards p{font-size:12px;color:#333}
+@media(max-width:700px){.cols,.phones,.cards{grid-template-columns:1fr}h1{font-size:26px}.topbar p{display:none}.phones img{max-width:260px;margin:0 auto}}
