@@ -64,3 +64,77 @@ h2.big{font-size:26px;text-align:center;margin:30px 0 10px}
 .ticks li::before{position:absolute;left:0;top:1px}
 .mod img{width:100%;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 @media(max-width:700px){.features,.mod{grid-template-columns:1fr}.cd-boxes div{width:62px}.cd-boxes b{font-size:30px}}
+.mt{margin-top:46px}
+.bonuses{max-width:760px;margin:0 auto;padding:40px 20px 20px;text-align:left}
+.bonuses .kicker,.bonuses h2{text-align:center}
+.bonus{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;margin-top:26px}
+.ribbon{background:#ff9a2e;color:#fff;font-weight:800;font-style:italic;font-size:19px;text-align:center;padding:2px 0;margin-bottom:14px}
+.bonus h3{font-size:14px;margin-bottom:4px}
+.val{color:#2f9e1f;font-weight:700;font-size:13px;margin-bottom:8px}
+.gticks{list-style:none;font-size:11px}
+.gticks li,.pl li,.create li,.whocard p{position:relative}
+.gticks li{padding-left:20px;margin-bottom:6px}
+.gticks li::before,.pl li::before{content:"✓";position:absolute;left:0;top:1px;width:13px;height:13px;border-radius:50%;background:#2fb344;color:#fff;font-size:9px;text-align:center;line-height:13px}
+.vid{max-width:640px;margin:0 auto;padding:40px 20px;text-align:center}
+.vid h2.big{font-size:22px}
+.vid .video{box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.dark{background:#2f3d4f;color:#fff;padding:44px 20px 50px;text-align:center}
+.dark .lead{color:#dfe5ec}
+.dark h2.big{margin-top:0}
+.who{max-width:760px;margin:0 auto 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left}
+.whocard{background:#3b4a5d;border-radius:6px;padding:12px;display:flex;gap:8px;font-size:10px;line-height:1.4}
+.chk{flex:0 0 14px;height:14px;background:#2fb344;border-radius:3px}
+.ready{max-width:620px;margin:0 auto 20px;font-size:20px;font-weight:800;line-height:1.3}
+.ready mark{background:#ffe600;color:#111;padding:0 3px}
+.create{list-style:none;max-width:560px;margin:20px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;text-align:left;font-size:11px}
+.create li{padding-left:22px}
+.create li::before{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;background:#6b86ff;border-radius:3px}
+.guar{background:#000;color:#fff;text-align:center;padding:30px 20px 36px}
+.guar img{width:90px;margin:0 auto 14px}
+.guar h2{font-size:18px;max-width:480px;margin:0 auto 12px}
+.guar p{max-width:520px;margin:0 auto;font-size:10px;color:#ddd}
+.pricing{padding:34px 16px 40px;text-align:center}
+.pricing .lead.it{font-style:italic;font-weight:700;color:#111;margin-bottom:22px}
+.plans{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:12px;align-items:start}
+.plan{border-radius:10px;padding:14px 12px 16px;text-align:left}
+.basic,.elite{background:#dcdce2}
+.pro{background:#1e0f5c;color:#fff}
+.rec{color:#ffe600;font-weight:800;text-align:center;font-size:14px;margin-bottom:6px}
+.pname{background:#fff;color:#111;text-align:center;font-size:12px;font-style:italic;padding:7px 4px;border-radius:6px;margin-bottom:10px}
+.pname.grad{background:linear-gradient(90deg,#ff9a2e,#e3262e);color:#fff}
+.pr{text-align:center;font-size:20px;font-weight:800;margin-bottom:10px}
+.pr s{color:#c0121f;font-size:18px}
+.pr.glow{color:#38e5ff;background:#0b0430;border:1px solid #38e5ff;border-radius:8px;padding:4px}
+.pr.glow s{color:#ff6a6a}
+.pl{list-style:none;font-size:9.5px;font-weight:700;margin-bottom:10px}
+.pl li{padding-left:18px;margin-bottom:6px}
+.pl li.no::before{content:"✕";background:#e32b2b}
+.prem{border:1.5px dashed #ffe600;border-radius:4px;padding:8px;margin-bottom:12px}
+.prem>p{text-align:center;color:#ffe600;font-weight:800;font-size:13px;margin-bottom:8px}
+.buybox{background:#fff;border-radius:8px;text-align:center;padding:10px 8px;margin-top:14px;color:#111}
+.buybox small{display:block;font-size:10px}
+.buybox strong{display:block;color:#c0121f;font-size:22px;margin:2px 0 8px}
+.buy{display:block;background:#2f9e1f;color:#fff;text-decoration:none;font-weight:800;font-size:16px;border-radius:20px;padding:6px 0;box-shadow:0 3px 0 #1f7a14}
+.buybox em{display:block;font-size:8px;margin-top:6px;color:#555}
+.remember{padding:30px 20px 50px;text-align:center}
+.remember>h2{font-size:14px;max-width:620px;margin:0 auto 8px}
+.remember>p{font-size:11px;max-width:620px;margin:0 auto 24px}
+.offer{max-width:420px;margin:0 auto;background:#2f3d4f;color:#fff;border-radius:8px;padding:22px 20px 26px}
+.offer .small{font-size:8px;font-weight:700;letter-spacing:.06em}
+.offer h3{font-size:20px;margin:6px 0 12px}
+.incl{font-size:10px;margin:12px 0}
+.oprice{font-size:26px}
+.oprice s{font-size:14px;opacity:.7}
+.save{font-size:9px;margin-bottom:12px}
+.faq{background:#2f3d4f;padding:30px 20px 40px}
+.faq h2{color:#fff;text-align:center;font-size:20px;margin-bottom:18px}
+.faq details{max-width:420px;margin:0 auto 10px;background:#fff;border-radius:6px;font-size:11px}
+.faq summary{cursor:pointer;font-weight:700;padding:10px 14px;list-style:none;display:flex;justify-content:space-between}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"◆";color:#e32b2b;font-size:8px;margin-left:10px;align-self:center}
+.faq details p{padding:0 14px 12px;color:#444}
+.final{background:#111;color:#fff;text-align:center;padding:30px 20px}
+.final p{font-size:11px;font-weight:700;margin-bottom:10px}
+.foot{background:#111;color:#fff;text-align:center;padding:16px;border-top:1px solid #333;font-size:11px}
+.foot small{display:block;color:#888;margin-top:4px}
+@media(max-width:700px){.bonus,.who,.plans,.create{grid-template-columns:1fr}.bonus img{max-width:140px}.who{grid-template-columns:1fr}}
